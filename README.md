@@ -1,5 +1,12 @@
 # Fear Conditioning, Extinction, Recall, and Renewal: SPM12 fMRI Analysis Scripts
 
+## Citation
+
+This repository contains the code accompanying:
+
+Badarnee M, Wen Z, Moallem BI, Maren S, Milad MR (2025). Neural Representation of Associative Threat Learning in Pulvinar Divisions, Lateral Geniculate Nucleus, and Mediodorsal Thalamus in Humans. *eLife* https://doi.org/10.7554/eLife.108043
+
+
 This repository contains MATLAB scripts used for first- and second-level fMRI analyses of **fear conditioning, extinction, recall, and renewal** with **SPM12**. The scripts are shared to document the analysis workflow and facilitate reproducibility. They require study-specific paths, participant lists, and contrast selections before use.
 
 ## Requirements
